@@ -7,8 +7,7 @@ class ev_sb extends uvm_scoreboard;
  
   ev_seq_item in;
   ev_seq_item out;
- bit       pend_en;
-bit [7:0] pend_val;
+
  
   // VGA expected frame
 
